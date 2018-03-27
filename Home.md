@@ -1,10 +1,10 @@
 # Short Name
 
-Develop a fully featured web app built on the Watson Discovery Service
+Develop a fully featured web app built on the Watson Discovery and Watson Knowledge Studio Services
 
 # Short Description
 
-In this Code Pattern, we walk you through a working example of a web application that queries and manipulates data from the Watson Discovery Service. This web app contains multiple UI components that you can use as a starting point for developing your own Watson Discovery Service applications.
+In this Code Pattern, we walk you through a working example of a web application that queries and manipulates data from the Watson Discovery Service. The data enrichments are enhanced by the creation of a data model using Watson Knowledge Studio. This web app contains multiple UI components that you can use as a starting point for developing your own Watson Discovery Service applications.
 
 # Offering Type
 
@@ -18,6 +18,7 @@ The main benefit of using the Watson Discovery Service is its powerful analytics
 * Categories - classification of the data into a hierarchy of categories up to 5 levels deep.
 * Concepts - identified general concepts that aren't necessarily referenced in the data.
 * Keywords - important topics typically used to index or search the data.
+* Entity Types - the classification of the discovered entities, such as person, location, or job title.
 * Sentiment - the overall positive or negative sentiment of each document.
 
 # Authors
@@ -34,7 +35,7 @@ By [Rich Hagarty](https://developer.ibm.com/code/community/advocates/rich.hagart
 
 # Video
 
-* https://www.youtube.com/watch?v=5EEmQwcjUa4
+* COMING
 
 # Overview
 
@@ -49,7 +50,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Flow
 
-![](https://github.com/IBM/watson-discovery-ui/blob/master/doc/source/images/architecture.png)
+![](https://github.com/IBM/watson-discovery-food-reviews/blob/master/doc/source/images/architecture.png)
 
 1. The Airbnb review json files are added to the Discovery collection.
 2. The user interacts with the backend server via the app UI. The frontend app UI uses React to render search results and can reuse all of the views that are used by the backend for server side rendering. The frontend is using semantic-ui-react components and is responsive.
@@ -59,7 +60,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 # Included components
 
 * [Watson Discovery](https://www.ibm.com/watson/developercloud/discovery.html): A cognitive search and content analytics engine for applications to identify patterns, trends, and actionable insights.
-
+* [Watson Knowledge Studio](https://www.ibm.com/watson/services/knowledge-studio/): Teach Watson the language of your domain with custom models that identify entities and relationships unique to your industry, in unstructured text. Use the models in Watson Discovery, Watson Natural Language Understanding, and Watson Explorer.
 # Featured technologies
 
 * [Cognitive](https://developer.ibm.com/watson/): Watson is a cognitive technology that can think like a human.
@@ -67,7 +68,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-* http://developer.ibm.com/code/?p=30912&preview=1&_ppp=5253b3942b
+* COMING
 
 # Links
 

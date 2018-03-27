@@ -18,8 +18,10 @@ The main benefit of using the Watson Discovery Service is its powerful analytics
 * Categories - classification of the data into a hierarchy of categories up to 5 levels deep.
 * Concepts - identified general concepts that aren't necessarily referenced in the data.
 * Keywords - important topics typically used to index or search the data.
-* Entity Types - the classification of the discovered entities, such as person, location, or job title.
+* Entity Types -  the classification of the discovered entities, such as person, location, or job title.
 * Sentiment - the overall positive or negative sentiment of each document.
+
+With Watson Knowledge Studio (WKS), data modeling can be used to inform Watson Discovery of additional entities and relationships that go beyond its default entity extraction and enrichment process. Through the use of annotations, the user can indicate entities and entity relationships on a small subset of documents, which can then be applied to a much larger set of similar documents. This model can then be applied to a Watson Discovery service instance and encorporated into the Discovery enrichment process as documents are uploaded into the service. 
 
 # Authors
 
@@ -39,23 +41,27 @@ By [Rich Hagarty](https://developer.ibm.com/code/community/advocates/rich.hagart
 
 # Overview
 
-In this developer journey, we will create a Node.js web app built on Watson Discovery. Through the use of various UI components, this app will demonstrate how to extract and visualize the enriched data provided by the powerful Watson Discovery analytics engine.
+In this developer journey, we will create a Node.js web app built on Watson Discovery and Watson Knowledge Studio. Through the use of various UI components, this app will demonstrate how to extract and visualize the enriched data provided by the powerful Watson Discovery analytics engine, enhanced by a custom built Watson Knowledge Studio data model created specifically for handling food review type data.
  
 When the reader has completed this Code Pattern, they will understand how to:
-
- * Load and enrich data in the Watson Discovery Service.
- * Query and manipulate data in the Watson Discovery Service.
- * Create UI components to represent enriched data created by the Watson Discovery Service.
- * Build a complete web app that utilizes popular JavaScript technologies to feature Watson Discovery Service data and enrichments.
+* Use Watson Knowledge Studio to create a data model.
+* Deploy a WKS model to Watson Discovery.
+* Load and enrich data in the Watson Discovery Service.
+* Query and manipulate data in the Watson Discovery Service.
+* Create UI components to represent enriched data created by the Watson Discovery Service.
+* Build a complete web app that utilizes popular JavaScript technologies to feature Watson Discovery Service data and enrichments.
 
 # Flow
 
 ![](https://github.com/IBM/watson-discovery-food-reviews/blob/master/doc/source/images/architecture.png)
 
-1. The Airbnb review json files are added to the Discovery collection.
-2. The user interacts with the backend server via the app UI. The frontend app UI uses React to render search results and can reuse all of the views that are used by the backend for server side rendering. The frontend is using semantic-ui-react components and is responsive.
-3. User input is processed and routed to the backend server, which is responsible for server side rendering of the views to be displayed on the browser. The backend server is written using express and uses express-react-views engine to render views written using React.
-4. The backend server sends user requests to the Watson Discovery Service. It acts as a proxy server, forwarding queries from the frontend to the Watson Discovery Service API while keeping sensitive API keys concealed from the user.
+1. A sample set of review documents are loaded into WKS for annotation.
+2. A WKS model is created.
+3. The WKS model is applied to a Watson Discovery service instance.
+4. The food review json files are added to the Discovery collection.
+5. The user interacts with the backend server via the app UI. The frontend app UI uses React to render search results and can reuse all of the views that are used by the backend for server side rendering. The frontend is using semantic-ui-react components and is responsive.
+6. User input is processed and routed to the backend server, which is responsible for server side rendering of the views to be displayed on the browser. The backend server is written using express and uses express-react-views engine to render views written using React.
+7. The backend server sends user requests to the Watson Discovery Service. It acts as a proxy server, forwarding queries from the frontend to the Watson Discovery Service API while keeping sensitive API keys concealed from the user.
 
 # Included components
 

@@ -29,7 +29,7 @@ By [Rich Hagarty](https://developer.ibm.com/code/community/advocates/rich.hagart
 
 # Code
 
-* https://github.com/IBM/watson-discovery-ui
+* https://github.com/IBM/watson-discovery-food-reviews
 
 # Demo
 

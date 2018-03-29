@@ -1,6 +1,6 @@
 # Short Name
 
-Develop a web app built on the Watson Discovery and Watson Knowledge Studio Services
+Develop a web app built on the Watson Discovery and Watson Knowledge Studio
 
 # Short Description
 
